@@ -7,14 +7,14 @@
 
 ## O que é Mily MC ITM?
 
-* [**Mily MC ITM**](https://github.com/xdshiho/ViroViroIce/wiki/Modcharts/) _(abreviação de Mily Modcharting: Into the Music)_ é um sistema de modcharting para Friday Night Funkin', desenvolvido utilizando a [API de Lua da Psych Engine](https://gamebanana.com/mods/309789) e projetado especificamente para a engine [ViroViroIce](https://github.com/xdshiho/ViroViroIce).
+* [**Mily MC ITM**](https://github.com/xdshiho/ViroViroIce/wiki/Modcharts/) _(abreviação de Mily Modcharting: Into the Music)_ é um sistema de modcharting para Friday Night Funkin', desenvolvido utilizando a [API de Lua da Psych Engine](https://gamebanana.com/mods/309789) e projetado especificamente para a engine [ViroViroIce](https://github.com/0mily/ViroViroIce-Engine).
 
 > * Facilidade e agilidade
 > * API própria
 > * Lésbica
 > * Inúmeras animações matemáticas iradas
 > * Customização praticamente infinita 
-> * Suporte a modifiers customizados<sup>[[1]](https://github.com/0mily/ViroViroIce-Engine/wiki/MilyMC-ITM-%28Modcharts%29/#modifiers-customizados-)</sup>
+> * Suporte a modifiers customizados<sup>[[1]](https://github.com/0mily/ViroViroIce-Engine/wiki/MilyMC-ITM-(Modcharts)#modifiers-customizados-)</sup>
 
 Os modcharts de música ficam em:
 
