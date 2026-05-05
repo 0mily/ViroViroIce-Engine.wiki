@@ -17,6 +17,12 @@
 | Feature | Psych Engine | ViroViroIce Engine |
 |---|---|---|
 | Chart Editor | <img width="320" height="180" alt="583925051-e5daeaa2-4b1a-4820-98cb-c7b91c1ee334" src="https://github.com/user-attachments/assets/23a90b37-68e3-4dd9-8876-8e74352b7e5a" /> | <img width="320" height="180" alt="583925051-e5daeaa2-4b1a-4820-98cb-c7b91c1ee334" src="https://github.com/user-attachments/assets/23a90b37-68e3-4dd9-8876-8e74352b7e5a" />|
+| Dropshadow Editor | N/A | <img width="320" height="180" alt="583925051-e5daeaa2-4b1a-4820-98cb-c7b91c1ee334" src="https://github.com/user-attachments/assets/23a90b37-68e3-4dd9-8876-8e74352b7e5a" />|
+| Character Editor | <img width="320" height="180" alt="583925051-e5daeaa2-4b1a-4820-98cb-c7b91c1ee334" src="https://github.com/user-attachments/assets/23a90b37-68e3-4dd9-8876-8e74352b7e5a" /> | <img width="320" height="180" alt="583925051-e5daeaa2-4b1a-4820-98cb-c7b91c1ee334" src="https://github.com/user-attachments/assets/23a90b37-68e3-4dd9-8876-8e74352b7e5a" />|
+| Converters | <img width="320" height="180" alt="583925051-e5daeaa2-4b1a-4820-98cb-c7b91c1ee334" src="https://github.com/user-attachments/assets/23a90b37-68e3-4dd9-8876-8e74352b7e5a" /> | <img width="320" height="180" alt="583925051-e5daeaa2-4b1a-4820-98cb-c7b91c1ee334" src="https://github.com/user-attachments/assets/23a90b37-68e3-4dd9-8876-8e74352b7e5a" />|
+| Stage Editor | <img width="320" height="180" alt="583925051-e5daeaa2-4b1a-4820-98cb-c7b91c1ee334" src="https://github.com/user-attachments/assets/23a90b37-68e3-4dd9-8876-8e74352b7e5a" /> | <img width="320" height="180" alt="583925051-e5daeaa2-4b1a-4820-98cb-c7b91c1ee334" src="https://github.com/user-attachments/assets/23a90b37-68e3-4dd9-8876-8e74352b7e5a" />|
+| UI | <img width="320" height="180" alt="583925051-e5daeaa2-4b1a-4820-98cb-c7b91c1ee334" src="https://github.com/user-attachments/assets/23a90b37-68e3-4dd9-8876-8e74352b7e5a" /> | <img width="320" height="180" alt="583925051-e5daeaa2-4b1a-4820-98cb-c7b91c1ee334" src="https://github.com/user-attachments/assets/23a90b37-68e3-4dd9-8876-8e74352b7e5a" />|
+| Virtual Cam | N/A | <img width="320" height="180" alt="583925051-e5daeaa2-4b1a-4820-98cb-c7b91c1ee334" src="https://github.com/user-attachments/assets/23a90b37-68e3-4dd9-8876-8e74352b7e5a" />|
 
 
 
