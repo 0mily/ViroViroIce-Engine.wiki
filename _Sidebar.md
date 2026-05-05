@@ -1,4 +1,5 @@
 # ViroViroIce Engine Setup
 
 ## [About VVIE](features)
-- [Structure](features#Estrutura-básica)
+  - [Features](features#Novidades-e-comparações)
+  - [Structure](features#Estrutura-básica)
