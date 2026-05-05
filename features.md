@@ -1,11 +1,22 @@
 # ViroViroIce Engine About + Features
 
+<p align="center">
+<img width="794" height="90" alt="VIROVIRO LOGO" src="https://github.com/user-attachments/assets/86e0cd61-8e89-418a-8356-98fafdb0343f" />
+
 <p align="center"><b>ViroViroIce</b> é uma versão <b>extremamente</b> modificada da <a href="https://github.com/inky03/PsychEngineMint">Psych Engine Mint</a> criada por <b>Ashley</b> e, também, muito baseada na <a href="https://github.com/NMVTeam/NightmareVision">NightmareVision</a> e <a href="https://github.com/CodenameCrew/CodenameEngine">Codename Engine</a>. Focada principalmente em Soft coding com .lua e .xml!
 
 
 ***
 
+
+
 ## Novidades e comparações
+
+- Assim como suas inspirações, a ViroViroIce Engine (que vou começar a abreviar como VVIE) tem inúmeras novidades que a fazem ser uma engine totalmente diferente da maioria das engines.
+
+| Feature | Psych Engine | ViroViroIce Engine |
+|---|---|---|
+| Chart Editor | <img width="320" height="180" alt="583925051-e5daeaa2-4b1a-4820-98cb-c7b91c1ee334" src="https://github.com/user-attachments/assets/23a90b37-68e3-4dd9-8876-8e74352b7e5a" /> | <img width="320" height="180" alt="583925051-e5daeaa2-4b1a-4820-98cb-c7b91c1ee334" src="https://github.com/user-attachments/assets/23a90b37-68e3-4dd9-8876-8e74352b7e5a" />|
 
 
 
