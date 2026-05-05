@@ -5,6 +5,10 @@
 
 ***
 
+## Novidades e comparações
+
+
+
 ## Estrutura básica
 
 - Uma das features principais da Engine é como sua estrutura é formatada. Com a pasta de mods tendo sua estrutura reformulada para se assemelhar bastante com sua inspiração, [NightmareVision](https://github.com/NMVTeam/NightmareVision).
