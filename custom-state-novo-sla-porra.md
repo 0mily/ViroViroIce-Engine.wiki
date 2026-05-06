@@ -72,7 +72,7 @@
 - Neste outro método, você utiliza de outro state para abrir o State customizado. Ou seja, vamos supor que você tenha um state. Seja editando outro state, ou apenas um customizado mesmo. Você pode fazer um dos seguintes APIs dentro do arquivo:
 
 ```lua
-     switchState('MyState')
+     openCustomState('MyState')
 ```
 
 - Desta forma, a engine vai conseguir transicionar para o Custom State que você criou.
@@ -80,4 +80,5 @@
 
 ## Custom States
 
-  - Custom States são States naturalmente vazios em conteúdo, onde se é criado para states totalmente novos. E neles você poderá criar desde algo bem simples, como um novo menu inteiramente refeito sem necessáriamente precisar editar por cima de outros.
+  - Custom States são States naturalmente vazios em conteúdo, onde se é criado para states totalmente novos. E neles você poderá criar desde algo bem simples, como um novo menu inteiramente refeito sem necessáriamente precisar editar por cima de outros states. Eles podem ser qualquer coisa que você desejar, por tanto que o state faça tudo certinho.
+
