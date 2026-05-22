@@ -65,6 +65,8 @@
 │   ├── scripts/
 │   ├── states/
 │   └── substates/
+│   └── stages/
+│   └── levels/
 ├── fonts
 ├── images
 ├── songs/
@@ -75,8 +77,7 @@
 ├── music/
 ├── shaders/
 ├── objects/
-├── sounds/
-└── weeks/</pre>
+└── sounds/</pre>
 </td>
 </tr>
 </tbody>
