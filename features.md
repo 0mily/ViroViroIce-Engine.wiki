@@ -64,8 +64,8 @@
 │   ├── events/
 │   ├── scripts/
 │   ├── states/
-│   └── substates/
-│   └── stages/
+│   ├── substates/
+│   ├── stages/
 │   └── levels/
 ├── fonts
 ├── images
