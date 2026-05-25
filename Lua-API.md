@@ -1,56 +1,45 @@
-# Lua API Legal e Bacana (WIP)
-Por conveniencia:
+# Lua API (legal e bacana) (WIP)
 
-[API da Psych original](https://shadowmario.github.io/psychengine.lua/)
+This page will list all the new variables, callbacks, functions and changes ViroViroIce adds to lua scripting. Check out the links below for help with og Psych Engine stuff and the new things Psych Engine Mint adds (since VVIE is a Psych Mint fork!!).
 
-[API da PsychWiki](https://github.com/MemeFlavor/PsychWiki/wiki/)
-
-[Changelog da Psych Mint](https://github.com/inky03/PsychEngineMint/blob/mod/docs/CHANGELOG.md)
-
-(todos os links ainda levam pro repo antigo... isso é problema pra Shiho de amanhã!)
-
-Pule para alguma sessão da wiki:
-[Variáveis](https://github.com/xdshiho/ViroViroIce/wiki/Lua-API#vari%C3%A1veis) | [Callbacks](https://github.com/xdshiho/ViroViroIce/wiki/Lua-API#callbacks) | [Funções](https://github.com/xdshiho/ViroViroIce/wiki/Lua-API#fun%C3%A7%C3%B5es)
+[Psych Engine's Lua API](https://shadowmario.github.io/psychengine.lua/) | [PsychWiki](https://github.com/MemeFlavor/PsychWiki/wiki/) | [Psych Engine Mint Changelog](https://github.com/inky03/PsychEngineMint/blob/mod/docs/CHANGELOG.md)
 
 ***
 
-## Variáveis
+## Variables
 
-* **`stageUI`**: Retorna o nome da UI atual. Retorna `normal` por padrão.
-* **`sustainAlpha`**: Retorna a opacidade das notas longas.
-* **`opaqueStrums`**: Retorna `true` se os strums forem opacos.
-* **`mechanics`**: Retorna `true` se as mecânicas estiveram ativas.
-* **`modchart`**: Retorna `true` se os modcharts estiverem ativos.
-* **`pixelRender`**: Retorna `true` se stages de pixel usarem a renderização pixel perfect.
-* **`allowMiku`**: Retorna `true` se o easter egg da Miku D-Sides for permitido.
-* **`allowNeatRating`**: Retorna `true` se o rating de "Neat!!!" for permitido.
-* **`extra`**: Retorna `true` se... extra?
+* **`stageUI`**: Returns the current UI name.
+* **`sustainAlpha`**: Returns the opacity of long notes.
+* **`opaqueStrums`**: Returns `true` if the strums are opaque.
+* **`mechanics`**: Returns `true` if mechanics are enabled.
+* **`modchart`**: Returns `true` if modcharts are enabled.
+* **`pixelRender`**: Returns `true` if pixel stages are using pixel perfect rendering.
+* **`allowMiku`**: Returns `true` if the Miku D-Sides easter egg is allowed.
+* **`allowNeatRating`**: Returns `true` if the "Neat!!!" rating is allowed.
+* **`extra`**: Returns `true` if... extra? idk
 
 ***
 
 ## Callbacks
 
-### makeLuaBox(tag:String, abas:Array\<String\>, abaPadrão:String, largura:Int, altura:Int, x:Float, y:Float)
+### makeLuaBox(tag:String, tabs:Array\<String\>, defaultTab:String, width:Int, height:Int, x:Float, y:Float)
 
-Cria uma caixa com as `abas` fornecidadas. Adicione coisas nele com [add_ToBox](https://github.com/xdshiho/ViroViroIce/wiki/Lua-API#add_toboxtagstring-caixastring-abastring).
+Creates a "box" (the window thing you see in the editors) with the `tabs` provided. Add stuff inside of it with addToBox.
 
-* **`tag`**: Tag da sua caixa.
-* **`abas`**: As abas que a caixa irá ter.
-* **`abaPadrão`**: A aba que estará selecionada por padrão quando a caixa for criada.
-* **`largura`**: A largura/tamanho horizontal da caixa. (não use Float!!!)
-* **`altura`**: A altura/tamanho vertical da caixa. (não use Float!!!)
-* **`x`**: A posição horizontal da caixa.
-* **`y`**: A posição vertical da caixa.
-
-Adicione usando [addLuaBox](https://github.com/xdshiho/ViroViroIce/wiki/Lua-API#addlua_tagstring-colocarnafrentebool).
+* **`tag`**: Your box tag.
+* **`tabs`**: The tabs the box will have.
+* **`defaultTab`**: The tab that will be selected by default 
+* **`width`**: The box width.
+* **`height`**: The box height.
+* **`x`**: The box horizontal position.
+* **`y`**: The box vertical position.
 
 Exemplo:
 ```lua
-makeLuaBox('funnyBox', {'Aba 1', 'Aba 2', 'Aba 3'}, 'Aba 2', 300, 280, 0, 0)
+makeLuaBox('funnyBox', {'Tab 1', 'Tab 2', 'Tab 3'}, 'Tab 2', 300, 280, 0, 0)
+setObjectCamera('funnyBox', 'other')
+addLuaSprite('funnyBox', true) -- yeah you add it with addLuaSprite lol
 ```
-
-<img width="302" height="277" alt="image" src="https://github.com/user-attachments/assets/4f8a9348-1cb5-4f4d-9ec2-c344b7b8768d" /> _Uma caixa de 300x280 com a tag "funnyBox" na posição 0, 0 com 3 abas, a aba "Aba 2" é selecionada por padrão._
-
 
 ***
 
