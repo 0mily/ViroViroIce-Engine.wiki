@@ -16,7 +16,7 @@
 
 | Feature | Psych Engine | ViroViroIce Engine |
 |---|---|---|
-| Chart Editor | <img width="320" height="180" alt="583925051-e5daeaa2-4b1a-4820-98cb-c7b91c1ee334" src="https://github.com/user-attachments/assets/23a90b37-68e3-4dd9-8876-8e74352b7e5a" /> | <img width="320" height="180" alt="583925051-e5daeaa2-4b1a-4820-98cb-c7b91c1ee334" src="https://github.com/user-attachments/assets/23a90b37-68e3-4dd9-8876-8e74352b7e5a" />|
+| Chart Editor | <img width="320" height="180" alt="583925051-e5daeaa2-4b1a-4820-98cb-c7b91c1ee334" src="https://github.com/user-attachments/assets/23a90b37-68e3-4dd9-8876-8e74352b7e5a" /> | <img width="320" height="180" alt="screenshot-2026-05-25_10-38-39-129" src="https://github.com/user-attachments/assets/99c44823-1b03-44f0-9bd4-f1beedbed562" />|
 | Dropshadow Editor | N/A | <img width="320" height="180" alt="583925051-e5daeaa2-4b1a-4820-98cb-c7b91c1ee334" src="https://github.com/user-attachments/assets/23a90b37-68e3-4dd9-8876-8e74352b7e5a" />|
 | Character Editor | <img width="320" height="180" alt="583925051-e5daeaa2-4b1a-4820-98cb-c7b91c1ee334" src="https://github.com/user-attachments/assets/23a90b37-68e3-4dd9-8876-8e74352b7e5a" /> | <img width="320" height="180" alt="583925051-e5daeaa2-4b1a-4820-98cb-c7b91c1ee334" src="https://github.com/user-attachments/assets/23a90b37-68e3-4dd9-8876-8e74352b7e5a" />|
 | Converters | <img width="320" height="180" alt="583925051-e5daeaa2-4b1a-4820-98cb-c7b91c1ee334" src="https://github.com/user-attachments/assets/23a90b37-68e3-4dd9-8876-8e74352b7e5a" /> | <img width="320" height="180" alt="583925051-e5daeaa2-4b1a-4820-98cb-c7b91c1ee334" src="https://github.com/user-attachments/assets/23a90b37-68e3-4dd9-8876-8e74352b7e5a" />|
