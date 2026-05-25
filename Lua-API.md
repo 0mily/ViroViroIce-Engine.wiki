@@ -8,6 +8,7 @@ Por conveniencia:
 [Changelog da Psych Mint](https://github.com/inky03/PsychEngineMint/blob/mod/docs/CHANGELOG.md)
 
 (todos os links ainda levam pro repo antigo... isso é problema pra Shiho de amanhã!)
+
 Pule para alguma sessão da wiki:
 [Variáveis](https://github.com/xdshiho/ViroViroIce/wiki/Lua-API#vari%C3%A1veis) | [Callbacks](https://github.com/xdshiho/ViroViroIce/wiki/Lua-API#callbacks) | [Funções](https://github.com/xdshiho/ViroViroIce/wiki/Lua-API#fun%C3%A7%C3%B5es)
 
