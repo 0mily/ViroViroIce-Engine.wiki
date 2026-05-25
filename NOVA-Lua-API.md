@@ -1,4 +1,4 @@
-# As coisa de lua da engine legal!!! :]
+# Lua API Legal e Bacana (WIP)
 Por conveniencia:
 
 [API da Psych original](https://shadowmario.github.io/psychengine.lua/)
@@ -7,7 +7,7 @@ Por conveniencia:
 
 [Changelog da Psych Mint](https://github.com/inky03/PsychEngineMint/blob/mod/docs/CHANGELOG.md)
 
-
+(todos os links ainda levam pro repo antigo... isso é problema pra Shiho de amanhã!)
 Pule para alguma sessão da wiki:
 [Variáveis](https://github.com/xdshiho/ViroViroIce/wiki/Lua-API#vari%C3%A1veis) | [Callbacks](https://github.com/xdshiho/ViroViroIce/wiki/Lua-API#callbacks) | [Funções](https://github.com/xdshiho/ViroViroIce/wiki/Lua-API#fun%C3%A7%C3%B5es)
 
@@ -16,11 +16,14 @@ Pule para alguma sessão da wiki:
 ## Variáveis
 
 * **`stageUI`**: Retorna o nome da UI atual. Retorna `normal` por padrão.
-* **`mechanics`**: Retorna `true` ou `false` se a opção `Mechanics` estiver ativada ou não.
-* **`modchart`**: Retorna `true` ou `false` se a opção `Modchart` estiver ativada ou não.
-* **`pixelRender`**: Retorna `true` ou `false` se a opção `Week 6 Pixel Rendering` estiver ativada ou não.
-* **`allowMiku`**: Retorna `true` ou `false` se a opção `no Miku D-sides` estiver ativada ou não.
-* **`extra`**: Retorna `true` ou `false` se a opção `extra` estiver ativada ou não.
+* **`sustainAlpha`**: Retorna a opacidade das notas longas.
+* **`opaqueStrums`**: Retorna `true` se os strums forem opacos.
+* **`mechanics`**: Retorna `true` se as mecânicas estiveram ativas.
+* **`modchart`**: Retorna `true` se os modcharts estiverem ativos.
+* **`pixelRender`**: Retorna `true` se stages de pixel usarem a renderização pixel perfect.
+* **`allowMiku`**: Retorna `true` se o easter egg da Miku D-Sides for permitido.
+* **`allowNeatRating`**: Retorna `true` se o rating de "Neat!!!" for permitido.
+* **`extra`**: Retorna `true` se... extra?
 
 ***
 
