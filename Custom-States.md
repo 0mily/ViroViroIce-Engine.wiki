@@ -1,4 +1,8 @@
-O chatgpt quem fez tudo isso, plmds q irado (TEM MUITA VIAGEM EM ALGUMAS COISAS)
+placeholder feito por uma IA feito há uns meses ENQUANTO nn finalizo a versão boa!!!
+
+caso queira ver, ela estava assim:
+
+https://github.com/0mily/ViroViroIce-Engine/wiki/custom-state-novo-sla-porra#como-fazer-custom-states
 
 ---
 
