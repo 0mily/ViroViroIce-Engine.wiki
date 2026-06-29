@@ -10,7 +10,14 @@
 ## [Scripting](scripting)
 
   - [About](scripting#About)
-  - [Features](scripting#Features)
+### How to script on:
+      - [on Songs](scripting#Scripting-on-Songs)
+      - [on Characters](scripting#Scripting-on-Characters)
+      - [on GameOver](scripting#Scripting-on-GameOver)
+      - [on Pause Screen](scripting#Scripting-on-Pause-Screen)
+      - [Globally](scripting#Scripting-Globally)
+
+### API:
   - [Lua API](scripting#Lua-API)
   - [Hscripting](scripting#Hscripting)
 
