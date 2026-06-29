@@ -1,4 +1,7 @@
 # Lua API (legal e bacana) (WIP)
+> [!WARNING]
+> <p align="center"><img width="108" height="82" alt="Poppup_attack_infected_ad" src="https://github.com/user-attachments/assets/2330ce58-3a6b-4e2d-9910-839b48619464" /></p>
+> <p align="center">This page is incomplete!!!!!!</p>
 
 This page will list all the new variables, callbacks, functions and changes ViroViroIce adds to lua scripting. Check out the links below for help with og Psych Engine stuff and the new things Psych Engine Mint adds (since VVIE is a Psych Mint fork!!).
 
@@ -20,7 +23,10 @@ This page will list all the new variables, callbacks, functions and changes Viro
 
 ***
 
-## Callbacks
+## Callbacks And Functions
+<details>
+
+<summary>Box Callbacks/Functions</summary>
 
 ### makeLuaBox(tag:String, tabs:Array\<String\>, defaultTab:String, width:Int, height:Int, x:Float, y:Float)
 
@@ -34,7 +40,7 @@ Creates a "box" (the window thing you see in the editors) with the `tabs` provid
 * **`x`**: The box horizontal position.
 * **`y`**: The box vertical position.
 
-Exemplo:
+Example:
 ```lua
 makeLuaBox('funnyBox', {'Tab 1', 'Tab 2', 'Tab 3'}, 'Tab 2', 300, 280, 0, 0)
 setObjectCamera('funnyBox', 'other')
@@ -223,6 +229,48 @@ Exemplo:
 ```lua
 setProperty('cpuControlled', isInputTextOnFocus('funnyInputText')) -- botplay é ativado caso esteja escrevendo algo na caixa de texto com a tag de "funnyInputText"
 ```
+</details>
+
+<details>
+
+<summary>Shader Callbacks</summary>
+
+as funções de shader foram completamente alteradas. Ainda possibilita o uso do modo antigo da Psych Engine, porém agora teve uma total repaginação de tudo e como funciona.
+
+### setCameraShader(camera:String, shader:String)
+
+Aplica um shader na câmera específica.
+
+Exemplo:
+```lua
+initLuaShader("blur"); -- Shader engraçado
+
+setCameraShader("camGame", "blur"); -- Câmera engraçada
+```
+
+***
+
+### removeCameraShader(camera:String)
+
+Remove o shader em uma câmera específica.
+
+Exemplo:
+```lua
+removeCameraShader("camGame", "blur"); -- tchau Câmera engraçada
+```
+
+***
+
+### doTweenShader(tag:String, obj:String, shader:String, prop:String, value:Float, duration:Float, ease:String = "linear")
+
+Faz o tween de um shader.
+
+Exemplo:
+```lua
+doTweenShader('seios', 'camGame', 'intensity', 1, 0.5, "cubeOut"); -- legal
+```
+
+</details>
 
 ***
 
@@ -271,42 +319,4 @@ function onCheckBoxChecked(tag)
         minhaVar = getProperty('funnyCheckBox.checked') -- quando o check box com a tag de "funnyCheckBox" é macado/desmarcado "minhaVar" muda de valor (sim usar getProperty é meio paia mas tô vendo um jeito melhor de fazer isso!!)
     end
 end
-```
-***
-
-## Funções de Shader
-
-as funções de shader foram completamente alteradas. Ainda possibilita o uso do modo antigo da Psych Engine, porém agora teve uma total repaginação de tudo e como funciona.
-
-### setCameraShader(camera:String, shader:String)
-
-Aplica um shader na câmera específica.
-
-Exemplo:
-```lua
-initLuaShader("blur"); -- Shader engraçado
-
-setCameraShader("camGame", "blur"); -- Câmera engraçada
-```
-
-***
-
-### removeCameraShader(camera:String)
-
-Remove o shader em uma câmera específica.
-
-Exemplo:
-```lua
-removeCameraShader("camGame", "blur"); -- tchau Câmera engraçada
-```
-
-***
-
-### doTweenShader(tag:String, obj:String, shader:String, prop:String, value:Float, duration:Float, ease:String = "linear")
-
-Faz o tween de um shader.
-
-Exemplo:
-```lua
-doTweenShader('seios', 'camGame', 'intensity', 1, 0.5, "cubeOut"); -- legal
 ```
