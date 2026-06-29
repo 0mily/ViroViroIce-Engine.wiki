@@ -42,5 +42,7 @@ function onMoveCamera(target:String)
     x = var + 445;
 ```
 
-- This is because when the script is put on chrs folder, the script will understand that the DEFAULT of the script IS the character choosen. So functions like `opponentNoteHit` can be used on their neutral alternatives, such as `characterNoteHit`, etc.
+- This is because, once a script is placed inside a character's folder, the engine automatically binds it to that character.
+From that point on, you no longer need to specify whether it's `dad`, `boyfriend` or `gf`. The script always refers to the character itself, regardless of which slot it is currently using.
+This means that if the same character is loaded as the opponent, the player, or the girlfriend, the exact same script will work without any changes.
 > Neutral functions can be seen on [the API](scripting###Neutral-Functions) down below!
