@@ -11,11 +11,11 @@
 
   - [About](scripting#About)
 ### How to script on:
-      - [on Songs](scripting#Scripting-on-Songs)
-      - [on Characters](scripting#Scripting-on-Characters)
-      - [on GameOver](scripting#Scripting-on-GameOver)
-      - [on Pause Screen](scripting#Scripting-on-Pause-Screen)
-      - [Globally](scripting#Scripting-Globally)
+  - [on Songs](scripting#Scripting-on-Songs)
+  - [on Characters](scripting#Scripting-on-Characters)
+  - [on GameOver](scripting#Scripting-on-GameOver)
+  - [on Pause Screen](scripting#Scripting-on-Pause-Screen)
+  - [Globally](scripting#Scripting-Globally)
 
 ### API:
   - [Lua API](scripting#Lua-API)
