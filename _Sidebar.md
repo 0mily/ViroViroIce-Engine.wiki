@@ -13,9 +13,13 @@
 ### How to script on:
   - [on Songs](scripting#Scripting-on-Songs)
   - [on Characters](scripting#Scripting-on-Characters)
+  - [on Notetypes](scripting#Scripting-on-Notetypes)
+  - [on Events](scripting#Scripting-on-Events)
   - [on GameOver](scripting#Scripting-on-GameOver)
   - [on Pause Screen](scripting#Scripting-on-Pause-Screen)
   - [Globally](scripting#Scripting-Globally)
+
+  - [Minor Scripting](scripting#Minor-Scripting)
 
 ### API:
   - [Lua API](scripting#Lua-API)
