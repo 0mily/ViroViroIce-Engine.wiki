@@ -18,7 +18,7 @@
   - [on GameOver](scripting#Scripting-on-GameOver)
   - [on Pause Screen](scripting#Scripting-on-Pause-Screen)
   - [Globally](scripting#Scripting-Globally)
-
+---
   - [Minor Scripting](scripting#Minor-Scripting)
 
 ### API:
