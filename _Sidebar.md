@@ -8,6 +8,8 @@
   - [Features](features#Novidades-e-comparações)
   - [Structure](features#Estrutura-básica)
 
+## [Setup](basic-setup)
+
 ## [Scripting](scripting)
 
   - [About](scripting#About)
