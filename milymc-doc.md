@@ -58,7 +58,7 @@
 
 - those here are all the target Strings you will use. Each one means something.
 
->[!WARNING]
+>[!IMPORTANT]
 > > Keep in mind that after the UI change, This part will be changed only to `"strum<Float:Number>"` or the Both sides thing that will turn into `"all"`. So no more `MyDick_Strum` that for some reason don't use strings!!! It will be more easy and also better for songs with more than one Strum.
 > > The lanes will work by it's number order. So if opp side is `0-3` and player is `4-7`. If another strum is created between them, Player will not be `4-7` anymore. Being actually changed to `8-11` to be better to read. I hope it don't sounds confusing. It wont, wait for it :3
 
