@@ -32,5 +32,7 @@
 ## [MilyMC (Modcharting)](milymc-doc)
   - [About](milymc-doc#What-is-Mily-MC-ITM?)
 
+---
 
-<img width="128" height="128" alt="1000014983" src="https://github.com/user-attachments/assets/35e2a61d-4fc9-480a-a647-71f2dec27a2c" />
+<p align="center">
+<img width="90" height="90" alt="swag." src="https://github.com/user-attachments/assets/35e2a61d-4fc9-480a-a647-71f2dec27a2c" /></p>
