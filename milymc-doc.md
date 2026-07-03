@@ -39,7 +39,7 @@
 - To start Setting up your modchart, make sure to have the **Modchart** setting active on Options. Then, you will need to make a script file inside your song's folder. Just like this:
 
 ```txt
-<your mod>/songs/<song-name>/modchart.lua
+<modFolder>/songs/<song-name>/modchart.lua
 ```
 > - The engine can only read `modchart.lua` as a modchart file. Otherwise, if the file cannot be found or has any Syntax errors, the engine will trace the error.
 
@@ -50,3 +50,49 @@
 # How to Use it
 
 - Despise it's difference, the file works normally just like a Script file. Go to [the Scripting Wiki](scripting) to understand more about it.
+
+---
+
+
+## Variables
+
+- those here are all the target Strings you will use. Each one means something.
+
+>[!WARNING]
+> > Keep in mind that after the UI change, This part will be changed only to `"strum<Float:Number>"` or the Both sides thing that will turn into `"all"`. So no more `MyDick_Strum` that for some reason don't use strings!!! It will be more easy and also better for songs with more than one Strum.
+> > The lanes will work by it's number order. So if opp side is `0-3` and player is `4-7`. If another strum is created between them, Player will not be `4-7` anymore. Being actually changed to `8-11` to be better to read. I hope it don't sounds confusing. It wont, wait for it :3
+
+| Var Name | ⌖ |
+|---|---|
+| `BF_Strum` / `"bf"` / `"player"` | Player's Strum. |
+| `DAD_Strum` / `"dad"` / `"opponent"` | Opponent's Strum. |
+| `Strum_Gen` / `"gen"` / `"all"` / `"both"` | Both Strums. |
+| `0` 'til `7` | Specific Lane. |
+| `{0, 1, 2, 3}` | Specific LaneS. |
+
+---
+
+## Callbacks
+
+>[!WARNING]
+> > Will become outdated after UI change, being basically entirely changed to a system that can be used in more scripts.
+
+| Original | Modchart |
+|------------------|-------------|
+| `function onCreate()` | `function modChartCreate()` |
+| `function onCreatePost()` | `function modChartCreatePost()` |
+| `function onUpdate(elapsed)` | `function modChartUpdate(elapsed)` |
+| `function onUpdatePost(elapsed)` | `function modChartUpdatePost(elapsed)` |
+| `function onBeatHit()` | `function modChartBeatHit()` |
+| `function onStepHit()` | `function modChartStepHit()` |
+| `function onSectionHit()` | `function modChartSectionHit()` |
+| `function onMoveCamera(focus)` | `function modChartFocus(focus)` |
+| `function goodNoteHit(id, nd, nt, sus)` | `function modChartBFNote(id, nd, nt, sus)` |
+| `function opponentNoteHit(id, nd, nt, sus)` | `function modChartDADNote(id, nd, nt, sus)` |
+| `function goodNoteHitPre(id, nd, nt, sus)` | `function modChartBFNotePre(id, nd, nt, sus)` |
+| `function opponentNoteHitPre(id, nd, nt, sus)` | `function modChartDADNotePre(id, nd, nt, sus)` |
+| `function noteMiss(id, nd, nt, sus)` | `function modChartMiss(id, nd, nt, sus)` |
+| `function noteMissPress(id, nd, nt, sus)` | `function modChartMissPress(id, nd, nt, sus)` |
+| `function onSongStart()` | `function modChartSongStart()` |
+
+
