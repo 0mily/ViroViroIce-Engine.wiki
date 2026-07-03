@@ -31,7 +31,7 @@
   -
 
 ## [MilyMC (Modcharting)](milymc-doc)
-  - [About](milymc-doc#What-is-Mily-MC-ITM?)
+  - [About](milymc-doc#what-is-mily-mc-itm)
 
 ---
 
