@@ -11,16 +11,8 @@
 flowchart LR
     %% ROOT
     ROOT[(Your Mod)] --> FONTS[fonts]
-    ROOT --> SOUNDS[sounds]
     ROOT --> IMAGES[images]
     ROOT --> DATA[data]
-    ROOT --> MUSIC[music]
-
-    %% SOUNDS (Cleaned up, showing only main structure)
-    SOUNDS --> S_GEN(general)
-    SOUNDS --> S_GAME(game)
-    SOUNDS --> S_UN(unused)
-    SOUNDS --> S_ED(editors)
 
     %% IMAGES
     IMAGES --> I_CHRS(chrs)
@@ -87,20 +79,4 @@ flowchart LR
     DATA --> D_LEV(levels)
     DATA --> D_EVE(events)
     DATA --> D_CHR(chrs)
-
-    %% MUSIC (Deep paths kept only where .hxc scripts existed)
-    MUSIC --> M_GAME(game)
-    MUSIC --> M_EDIT(editors)
-    MUSIC --> M_MENU(menus)
-
-    M_GAME --> M_G_PAUSE(pause)
-    M_GAME --> M_G_GO(gameover)
-
-    M_G_GO --> M_G_GO_PICO(pico)
-    M_G_GO_PICO --> M_G_GO_P_SCR(scripts)
-    M_G_GO_P_SCR ==> M_G_GO_P_S_SLOP[SlopScript.hxc]@{shape: card}
-
-    M_G_GO_PICO --> M_G_GO_P_PIX(pixel)
-    M_G_GO_P_PIX --> M_G_GO_P_P_SCR(scripts)
-    M_G_GO_P_P_SCR ==> M_G_GO_P_P_S_SLOP[SlopScript.hxc]@{shape: card}
 ```
