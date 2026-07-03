@@ -18,7 +18,11 @@
   - [on Characters](scripting#Scripting-on-Characters)
   - [on Notetypes](scripting#Scripting-on-Notetypes)
   - [on Events](scripting#Scripting-on-Events)
+  - [on Dialogues (DialoguePlus)](scripting#Scripting-on-Dialogues)
   - [on GameOver](scripting#Scripting-on-GameOver)
+  - [on Dialogue Portraits](scripting#Dialogue-Portraits-Scripting)
+  - [on Icons](scripting#Scripting-on-Events)
+  - [on StoryMenu](scripting#Scripting-on-Events)
   - [on Pause Screen](scripting#Scripting-on-Pause-Screen)
   - [Globally](scripting#Scripting-Globally)
 ---
