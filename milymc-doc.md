@@ -33,9 +33,20 @@
 > > Everything said at this topic is supposed to change in a not-so-distant future. As you can see, we are currently working in a way to script modcharts not only at `modchart.lua` files using functions like `function milymc.create()` into your scripts. Also doing the same thing to Hscript. But for now, enjoy how it is for now!
 
 ---
+---
+---
 
-- To start Setuping your modchart, make sure to have the **Modchart** setting active on Options. Then, you will need to make a script file inside your song's folder. Just like this:
+- To start Setting up your modchart, make sure to have the **Modchart** setting active on Options. Then, you will need to make a script file inside your song's folder. Just like this:
 
 ```txt
 <your mod>/songs/<song-name>/modchart.lua
 ```
+> - The engine can only read `modchart.lua` as a modchart file. Otherwise, if the file cannot be found or has any Syntax errors, the engine will trace the error.
+
+- Now, after doing all that, the file will be working just fine inside the song.
+
+---
+
+# How to Use it
+
+- Despise it's difference, the file works normally just like a Script file. Go to [the Scripting Wiki](scripting) to understand more about it.
