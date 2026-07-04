@@ -3,7 +3,7 @@
 
 <p align="center">This page is still wip. Sorry if it take too long to finish, we are working on it.</p>
 
-[!IMPORTANT]
+> [!IMPORTANT]
 > This is made for Mily's dev build / future commits. Most of stuff here still not available for everyone.
 
 ---
