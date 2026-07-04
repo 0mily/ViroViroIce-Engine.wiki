@@ -18,6 +18,8 @@
   - [Creating new freeplay tabs](basic-tutorials#Creating-new-freeplay-tabs)
   - [Creating new mixes](basic-tutorials#Creating-new-mixes)
 
+  - [Organizing Lists](basic-tutorials#Organizing-Lists)
+
 ## [Scripting](scripting)
 
   - [About](scripting#About)
