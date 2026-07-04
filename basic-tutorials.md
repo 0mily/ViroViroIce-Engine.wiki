@@ -10,6 +10,20 @@
 ---
 ---
 
+# Creating new Characters
+
+- Creating new characters are quite. You first need the **SpriteSheet** or **Atlas** sprite in your `images/` folder.
+
+> It's not NEEDED, but i HIGHLY recommend you to put your sprites on `images/chrs` or `images/characters`
+ so it won't be confuse.
+
+<p align="center"><img width="529" height="299" alt="image" src="https://github.com/user-attachments/assets/188403d7-81c0-4d9d-8b59-2aa7f669a1eb" /></p>
+
+- **Now, inside the engine**, open the **Master Editor Menu** and select **Character Editor** Option.
+
+<p align="center"><img width="884" height="230" alt="image" src="https://github.com/user-attachments/assets/ec65af7e-c8e0-4ffe-9322-e3b72c344012" /></p>
+
+
 
 # Organizing Lists
 
