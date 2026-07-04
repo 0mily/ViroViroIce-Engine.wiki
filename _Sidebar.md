@@ -10,10 +10,10 @@
 
 ## [Basic Tutorials](basic-tutorials)
 
-  - [Creating new levels](basic-tutorials#Creating-new-levels)
   - [Creating new characters](basic-tutorials#Creating-new-characters)
   - [Creating new songs](basic-tutorials#Creating-new-songs)
   - [Creating new stages](basic-tutorials#Creating-new-stages)
+  - [Creating new levels](basic-tutorials#Creating-new-levels)
   - [Creating new stickers](basic-tutorials#Creating-new-stickers)
   - [Creating new freeplay tabs](basic-tutorials#Creating-new-freeplay-tabs)
   - [Creating new mixes](basic-tutorials#Creating-new-mixes)
