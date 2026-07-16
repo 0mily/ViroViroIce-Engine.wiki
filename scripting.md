@@ -82,14 +82,14 @@ function onLoad() {
 - `noteData` - Note index from `0` to `3`. ( <img width="17" height="17" alt="l" src="https://github.com/user-attachments/assets/a0bf9d01-95d4-4ca5-b3c8-66a38118112c" /> = `0` || <img width="17" height="17" alt="image" src="https://github.com/user-attachments/assets/4c7f6b3b-7956-413b-a7e1-3efd1ba743e0" /> = `1` || <img width="17" height="17" alt="image" src="https://github.com/user-attachments/assets/df9ce3f1-a69f-4afa-b270-8b4c1243371e" /> = `2` || <img width="17" height="17" alt="image" src="https://github.com/user-attachments/assets/697996cf-5ba2-444b-9ddd-5c50dd05f89e" /> = `3` )
 - `noteType` - Current note-type of your note.
 - `isSustainNote` - Whether the notes are a sustain note, or not.
-> - `strum` - which strum index. ( `0` to whatever index of strum. Or <img width="40" height="25" alt="image" src="https://github.com/user-attachments/assets/a2af7e1e-69d8-4a5e-ba38-dde707bb6d25" /> `player` to Specifically Player's Strum. )
+> - `strumIndex` - which strum index. ( `0` to whatever index of strum. Or <img width="40" height="25" alt="image" src="https://github.com/user-attachments/assets/a2af7e1e-69d8-4a5e-ba38-dde707bb6d25" /> `player` to Specifically Player's Strum. )
 
 > _Up-to-date var_
 - `missType` - Can be either `press`, `miss` or `both`.
 
 > deixar aqui cmg pra dps eu coisar em casa bleeehhh
-### function onNoteHit(noteData:Int, noteType:String, isSustainNote:Float, ?strum:Int)
-### function onNotePre(noteData:Int, noteType:String, isSustainNote:Float, ?strum:Int)
-### function onNoteMiss(noteData:Int, noteType:String, isSustainNote:Float, ?missType:Int, ?strum:Int)
-### function onSpawnNote(noteData:Int, noteType:String, isSustainNote:Float, ?strum:Int)
+### function onNoteHit(noteData:Int, noteType:String, isSustainNote:Float, ?strumIndex:Int)
+### function onNotePre(noteData:Int, noteType:String, isSustainNote:Float, ?strumIndex:Int)
+### function onNoteMiss(noteData:Int, noteType:String, isSustainNote:Float, ?missType:Int, ?strumIndex:Int)
+### function onSpawnNote(noteData:Int, noteType:String, isSustainNote:Float, ?strumIndex:Int)
 
