@@ -46,7 +46,7 @@
 | [Minor Scripting](scripting#Minor-Scripting) |
 | **API:** |
 | [Lua API](scripting#Lua-API) |
-| [Hscripting](scripting#Hscripting) |
+| [Hscripting](scripting#hscripting-) |
 
 
 # Scripting on Songs
