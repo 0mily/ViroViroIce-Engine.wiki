@@ -9,10 +9,45 @@
 
 <img width="750" height="250" alt="1000014992" src="https://github.com/user-attachments/assets/915b43ef-444d-4594-93f7-2b8f6d2ca912" />
 
+## IMPORTANT LINKS:
+[Hscript Iris Page](https://github.com/pisayesiwsi/hscript-iris)
+[Haxe API](https://api.haxe.org/)
+[Psych Engine's Lua API](https://shadowmario.github.io/psychengine.lua/)
+[Lua API](https://devdocs.io/lua~5.4/)
+
+## EXTRA LINKS:
+[PsychWiki (made by MemeFlavor!)](https://github.com/MemeFlavor/PsychWiki/wiki/)
+[CNE API](https://codename-engine.com/api-docs/)
+[NMV Scripting page](https://github.com/NMVTeam/NightmareVision/wiki/3.-Scripting)
+[Vslice Hscript page](https://funkincrew.github.io/funkin-modding-docs/20-using-hscript/20-00-using-hscript.html)
+
+---
+---
+---
+
 # About
 - This section is entirely about the scripting feature of the engine. Highly modified from Psych Engine's system.
 
     As you may have seen, the engine supports scripting in `.lua` and `.hxc`. The paths are almost quite the same and essentially, works by the same.
+
+| SUMMARY |
+|---|
+| [on Songs](scripting#Scripting-on-Songs) |
+| [on Characters](scripting#Scripting-on-Characters) |
+| [on Notetypes](scripting#Scripting-on-Notetypes) |
+| [on Events](scripting#Scripting-on-Events) |
+| [on Dialogues (DialoguePlus)](scripting#Scripting-on-Dialogues) |
+| [on GameOver](scripting#Scripting-on-GameOver) |
+| [on Dialogue Portraits](scripting#Dialogue-Portraits-Scripting) |
+| [on Icons](scripting#Scripting-on-Events) |
+| [on StoryMenu](scripting#Scripting-on-Events) |
+| [on Pause Screen](scripting#Scripting-on-Pause-Screen) |
+| [Globally](scripting#Scripting-Globally) |
+| [Minor Scripting](scripting#Minor-Scripting) |
+| **API:** |
+| [Lua API](scripting#Lua-API) |
+| [Hscripting](scripting#Hscripting) |
+
 
 # Scripting on Songs
 - Scripting on songs is quite simple. You just need to add your LuaScript / Hscript at `<ModFolder>/songs/<songName>/`. Then, it should work normally.
@@ -84,7 +119,7 @@ function onLoad() {
 - `isSustainNote` - Whether the notes are a sustain note, or not.
 > - `strumIndex` - which strum index. ( `0` to whatever index of strum. Or <img width="40" height="25" alt="image" src="https://github.com/user-attachments/assets/a2af7e1e-69d8-4a5e-ba38-dde707bb6d25" /> `player` to Specifically Player's Strum. )
 
-> _Up-to-date var_
+> _Up-to-date Field_
 - `missType` - Can be either `press`, `miss` or `both`.
 
 > deixar aqui cmg pra dps eu coisar em casa bleeehhh
@@ -92,4 +127,29 @@ function onLoad() {
 ### function onNotePre(noteData:Int, noteType:String, isSustainNote:Float, ?strumIndex:Int)
 ### function onNoteMiss(noteData:Int, noteType:String, isSustainNote:Float, ?missType:Int, ?strumIndex:Int)
 ### function onSpawnNote(noteData:Int, noteType:String, isSustainNote:Float, ?strumIndex:Int)
+
+---
+
+# Hscripting <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/7f9e9441-ba7a-4e0e-9a29-da487f8af938" />
+
+- Hscripting is a way of writing **[haxe](https://haxe.org/)** on scripts easier. And also, it's the most recommended way of scripting at the engine, with the supported file formats are `.hx`, `.hxc` and `.hscript`.
+- You can do whatever you want with Haxe scripts. Including, but not limited to: `Characters`, `Stages`, `States`, `In-game Scripts`, `Icons`, `Notes` and etc.
+
+# Global Functions
+
+| Function | About |
+|---|---|
+| **onLoad() / onCreate()** | runs immediately upon the script is created. |
+| **onCreatePost()** | runs immediately AFTER `super.create();`. |
+| **onUpdate(elapsed:Float)** | runs at update function. |
+| **onUpdatePost(elapsed:Float)** | similar to `onUpdate()`, but it runs AFTER `onUpdate()`. |
+| **onDestroy()** | runs right upon a state is destroyed. |
+| **onSubstateOpen()** | aint got no time |
+| **onSubstateClose()** | fuck |
+
+
+
+
+
+
 
