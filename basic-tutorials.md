@@ -27,6 +27,9 @@
 
 # Organizing Lists
 
+>[!NOTE]
+> - Decided to change this to a `.hxc` file, close to how Hscripts are made on Vslice. Doing this laterr
+
 - Organizing lists are simple. Each thing has it's own. All the lists are made with `.hxp` or `.toml` with the name of "<\thing>List.<\extension>".
 - They can be separed by categories and names. Making easier to find specific shit.
 
