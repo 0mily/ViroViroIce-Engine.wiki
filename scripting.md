@@ -10,16 +10,10 @@
 <img width="750" height="250" alt="1000014992" src="https://github.com/user-attachments/assets/915b43ef-444d-4594-93f7-2b8f6d2ca912" />
 
 ## IMPORTANT LINKS:
-[Hscript Iris Page](https://github.com/pisayesiwsi/hscript-iris)
-[Haxe API](https://api.haxe.org/)
-[Psych Engine's Lua API](https://shadowmario.github.io/psychengine.lua/)
-[Lua API](https://devdocs.io/lua~5.4/)
+[Hscript Iris Page](https://github.com/pisayesiwsi/hscript-iris) || [Haxe API](https://api.haxe.org/) || [Psych Engine's Lua API](https://shadowmario.github.io/psychengine.lua/) || [Lua API](https://devdocs.io/lua~5.4/)
 
 ## EXTRA LINKS:
-[PsychWiki (made by MemeFlavor!)](https://github.com/MemeFlavor/PsychWiki/wiki/)
-[CNE API](https://codename-engine.com/api-docs/)
-[NMV Scripting page](https://github.com/NMVTeam/NightmareVision/wiki/3.-Scripting)
-[Vslice Hscript page](https://funkincrew.github.io/funkin-modding-docs/20-using-hscript/20-00-using-hscript.html)
+[PsychWiki (made by MemeFlavor!)](https://github.com/MemeFlavor/PsychWiki/wiki/) || [CNE API](https://codename-engine.com/api-docs/) || [NMV Scripting page](https://github.com/NMVTeam/NightmareVision/wiki/3.-Scripting) || [Vslice Hscript page](https://funkincrew.github.io/funkin-modding-docs/20-using-hscript/20-00-using-hscript.html)
 
 ---
 ---
