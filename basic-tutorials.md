@@ -30,46 +30,146 @@
 >[!NOTE]
 > - Decided to change this to a `.hxc` file, close to how Hscripts are made on Vslice. Doing this laterr
 
-- Organizing lists are simple. Each thing has it's own. All the lists are made with `.hxp` or `.toml` with the name of "<\thing>List.<\extension>".
+- Organizing lists are simple. Each thing has it's own. All the lists are made with `.hxc` or `.toml` with the name of "<\thing>List.*".
 - They can be separed by categories and names. Making easier to find specific shit.
 
 ## Example from Vslice modpack on **Characters** section:
 
 ```haxe
-return [
-    {category: "none", names: []}, // Categories are good for scripts using it as "categoryListName" var.
+import core.data.Lists;
+
+class ChrList extends Lists
+{
+    public function new()
     {
-        category: "BFs", 
-        names: ["bf", "bf-car", "bf-christmas", "bf-pixel", "bf-gf", "bf-bro"]
-    },
+        super();
+    }
+
+    public function getCategories():Array<Dynamic>
     {
-        category: "GFs", 
-        names: ["gf", "gf-car", "gf-christmas", "gf-pixel", "gf-tank", "gf-bro"]
-    },
+        return [none(), bfs(), gfs(), picos(), nenes(), week1(), week2(), week4(), week5(), week6(), week7(), weekend1(), specialCollab1(), week8(), dead()];
+    }
+
+    public function none():Dynamic
     {
-        category: "Picos", 
-        names: ["pico", "pico-blazin", "pico-car (predict)", "pico-christmas", "pico-pixel", "pico-nene"]
-    },
+        return {
+            category: "none",
+            names: []
+        };
+    }
+
+    public function bfs():Dynamic
     {
-        category: "Nenes", 
-        names: ["nene", "nene-car", "nene-christmas", "nene-pixel", "nene-tank"]
-    },
-    {category: "Week 1", names: ["dad"]},
-    {category: "Week 2", names: ["spooky", "monster"]},
-    {category: "Week 4", names: ["mom-car", "mom"]},
-    {category: "Week 5", names: ["parents", "monster-christmas"]},
-    {category: "Week 6", names: ["senpai", "senpai-angry", "spirit"]},
-    {category: "Week 7", names: ["tankman", "gf-pico"]},
-    {category: "Weekend 1", names: ["darnell", "darnell-blazin"]},
+        return {
+            category: "BFs",
+            names: ["bf", "bf-car", "bf-christmas", "bf-pixel", "bf-gf", "bf-bro"]
+        };
+    }
+
+    public function gfs():Dynamic
     {
-        category: "SP. Collab 1", 
-        names: ["sakura", "yunjin", "kazuha", "chaewon", "eunchae"]
-    },
-    {category: "Week 8", names: ["experiment"]
-    },
+        return {
+            category: "GFs",
+            names: ["gf", "gf-car", "gf-christmas", "gf-pixel", "gf-tank", "gf-bro"]
+        };
+    }
+
+    public function picos():Dynamic
     {
-        category: "Dead", // needs to be exactly "Dead" to the death thing reads exactly witch category is.
-        names: ["bf-dead", "pico-dead", "bfPixel-dead", "picoPixel-dead", "---", "picoBomb-dead", "picoBlazin-dead", "bfFakeOut-dead"]}
-];
+        return {
+            category: "Picos",
+            names: ["pico", "pico-blazin", "pico-car (predict)", "pico-christmas", "pico-pixel", "pico-nene"]
+        };
+    }
+
+    public function nenes():Dynamic
+    {
+        return {
+            category: "Nenes",
+            names: ["nene", "nene-car", "nene-christmas", "nene-pixel", "nene-tank"]
+        };
+    }
+
+    public function week1():Dynamic
+    {
+        return {
+            category: "Week 1",
+            names: ["dad"]
+        };
+    }
+
+    public function week2():Dynamic
+    {
+        return {
+            category: "Week 2",
+            names: ["spooky", "monster"]
+        };
+    }
+
+    public function week4():Dynamic
+    {
+        return {
+            category: "Week 4",
+            names: ["mom-car", "mom"]
+        };
+    }
+
+    public function week5():Dynamic
+    {
+        return {
+            category: "Week 5",
+            names: ["parents", "monster-christmas"]
+        };
+    }
+
+    public function week6():Dynamic
+    {
+        return {
+            category: "Week 6",
+            names: ["senpai", "senpai-angry", "spirit"]
+        };
+    }
+
+    public function week7():Dynamic
+    {
+        return {
+            category: "Week 7",
+            names: ["tankman", "gf-pico"]
+        };
+    }
+
+    public function weekend1():Dynamic
+    {
+        return {
+            category: "Weekend 1",
+            names: ["darnell", "darnell-blazin"]
+        };
+    }
+
+    public function specialCollab1():Dynamic
+    {
+        return {
+            category: "SP. Collab 1",
+            names: ["sakura", "yunjin", "kazuha", "chaewon", "eunchae"]
+        };
+    }
+
+    public function week8():Dynamic
+    {
+        return {
+            category: "Week 8",
+            names: ["experiment"]
+        };
+    }
+
+    public function dead():Dynamic // this one you NEED to make it "dead" for the chart editor understands
+    {
+        return {
+            category: "Dead",
+
+            names: ["bf-dead", "pico-dead", "bfPixel-dead", "picoPixel-dead", "picoBomb-dead", "picoBlazin-dead", "bfFakeOut-dead"]
+        };
+    }
+}
 ```
-> `charList.hxp` on `data/` folder.
+> `characterList.hxc` on `data/lists` folder.
