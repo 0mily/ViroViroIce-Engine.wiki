@@ -12,8 +12,8 @@
 
 
 
+<p align="center"><img width="1002" height="557" alt="mily mc itm v4.0" src="https://github.com/user-attachments/assets/e2a62ecf-95eb-44b1-971d-cf9395323572" />
 
-<p align="center"><img width="1002" height="557" alt="mily mc itm v3-3" src="https://github.com/user-attachments/assets/230d5d74-51dc-4878-8a37-0f78e7318e96" />
 
 <p align="center"><b>A powerful Modcharting tool developed in Lua, tailored specifically to simplify <a href="https://ninja-muffin24.itch.io/funkin">Friday Night Funkin'</a>... Modcharting. Huh...</b></p>
 
@@ -24,34 +24,30 @@
 - [**Mily MC ITM**](https://github.com/xdshiho/ViroViroIce/wiki/Modcharts/) _(short for Mily Modcharting: Into the Music)_ is a modcharting tool for [Friday Night Funkin'](https://ninja-muffin24.itch.io/funkin), developed using the [Psych Engine Lua API](https://gamebanana.com/mods/309789) and specifically designed for [ViroViroIce engine](https://github.com/0mily/ViroViroIce-Engine).
 
 > * Easy and Newbie friendly
-> * 40+ Modifiers to play with
+> * 70+ Modifiers to play with
 > * Support for custom modifiers<sup>[[1]](https://github.com/0mily/ViroViroIce-Engine/wiki/MilyMC-ITM-(Modcharts)#modifiers-customizados-)</sup>
 
-## Setuping your Modchart
+## Callbacks
 
->[!WARNING]
-> > Everything said at this topic is supposed to change in a not-so-distant future. As you can see, we are currently working in a way to script modcharts not only at `modchart.lua` files using functions like `function milymc.create()` into your scripts. Also doing the same thing to Hscript. But for now, enjoy how it is for now!
+- The modcharts are called on normal scripts files by it's own callbacks. Both are different for `Lua` and `Hscripts`, so be aware on the details.
 
----
----
----
+| Lua | Hscript | What it does (?) |
+| --- | --- | ---|
+| **function milyMC.load()** | **function onMCload()** | runs immediately upon the script is created. |
+| **function milyMC.update(e)** | **function onMCupdate(e)** | runs at update function. |
+| **function milyMC.step(s)** | **function onMCstep(s)** | runs on every step, or in a specific step by using the field. |
+| **function milyMC.beat(b)** | **function onMCbeat(b)** | same as `milyMC.step(s)` but for beat. |
+| **function milyMC.section(st)** | **function onMCsection(st)** | same as `milyMC.step(s)` but for section. |
+| **function milyMC.finished(t)** | **function onMCfinished(t)** | runs immediately when some ease (tag) finishes it's tween. |
+> You can use Post and Pre variants too
 
-- To start Setting up your modchart, make sure to have the **Modchart** setting active on Options. Then, you will need to make a script file inside your song's folder. Just like this:
 
-```txt
-<modFolder>/songs/<song-name>/modchart.lua
-```
-> - The engine can only read `modchart.lua` as a modchart file. Otherwise, if the file cannot be found or has any Syntax errors, the engine will trace the error.
 
-- Now, after doing all that, the file will be working just fine inside the song.
 
----
 
-# How to Use it
 
-- Despise it's difference, the file works normally just like a Script file. Go to [the Scripting Wiki](scripting) to understand more about it.
 
----
+
 
 
 ## Variables
@@ -69,30 +65,3 @@
 | `Strum_Gen` / `"gen"` / `"all"` / `"both"` | Both Strums. |
 | `0` 'til `7` | Specific Lane. |
 | `{0, 1, 2, 3}` | Specific LaneS. |
-
----
-
-## Callbacks
-
->[!WARNING]
-> > Will become outdated after UI change, being basically entirely changed to a system that can be used in more scripts.
-
-| Original | Modchart |
-|------------------|-------------|
-| `function onCreate()` | `function modChartCreate()` |
-| `function onCreatePost()` | `function modChartCreatePost()` |
-| `function onUpdate(elapsed)` | `function modChartUpdate(elapsed)` |
-| `function onUpdatePost(elapsed)` | `function modChartUpdatePost(elapsed)` |
-| `function onBeatHit()` | `function modChartBeatHit()` |
-| `function onStepHit()` | `function modChartStepHit()` |
-| `function onSectionHit()` | `function modChartSectionHit()` |
-| `function onMoveCamera(focus)` | `function modChartFocus(focus)` |
-| `function goodNoteHit(id, nd, nt, sus)` | `function modChartBFNote(id, nd, nt, sus)` |
-| `function opponentNoteHit(id, nd, nt, sus)` | `function modChartDADNote(id, nd, nt, sus)` |
-| `function goodNoteHitPre(id, nd, nt, sus)` | `function modChartBFNotePre(id, nd, nt, sus)` |
-| `function opponentNoteHitPre(id, nd, nt, sus)` | `function modChartDADNotePre(id, nd, nt, sus)` |
-| `function noteMiss(id, nd, nt, sus)` | `function modChartMiss(id, nd, nt, sus)` |
-| `function noteMissPress(id, nd, nt, sus)` | `function modChartMissPress(id, nd, nt, sus)` |
-| `function onSongStart()` | `function modChartSongStart()` |
-
-
