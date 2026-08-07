@@ -17,6 +17,7 @@
   - [Creating new stickers](basic-tutorials#Creating-new-stickers)
   - [Creating new freeplay tabs](basic-tutorials#Creating-new-freeplay-tabs)
   - [Creating new mixes](basic-tutorials#Creating-new-mixes)
+  - [Creating new states](basic-tutorials#Creating-new-states)
 ---
   - [Organizing Lists](basic-tutorials#Organizing-Lists)
 
