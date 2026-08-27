@@ -3,6 +3,209 @@
 
 <p align="center"><b> Uma ferramenta de modcharting 100% em Lua, desenvolvida especialmente para esta engine. Um sistema livre, poderoso e de código aberto, criado para facilitar o modcharting em músicas de <a href="https://ninja-muffin24.itch.io/funkin">Friday Night Funkin'</a>. </b></p>
 
+>[!IMPORTANT]
+THIS IS REAAAAAAAAAALLY OUTDATED DO NOT USE FOR NOW!!! MILY 4.0.1 IS PRETTY DIFFERENT
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+> x
+
+
 
 ***
 
