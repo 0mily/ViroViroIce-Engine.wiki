@@ -2,7 +2,7 @@
 <p align="center"><img width="200" height="151" alt="weepoh" src="https://github.com/user-attachments/assets/cada5e4a-5907-45ac-862d-e0d429f62e5f" /></p>
 
 
-<p align="center">This page is still wip to unslop the old one. But fear not, the old one still pretty okay to use.</p>
+<p align="center">This page is still wip to unslop the old one, Which is PRETTY outdated.</p>
 <p align="center"><a href="https://github.com/0mily/ViroViroIce-Engine/wiki/MilyMC-ITM-(Modcharts)">Click Here</a>.</p>
 
 
