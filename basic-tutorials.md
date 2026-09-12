@@ -36,16 +36,16 @@
 ## Example from Vslice modpack on **Characters** section:
 
 ```haxe
-import core.data.Lists;
+import backend.lists.Character;
 
-class ChrList extends Lists
+class CharacterList extends Character
 {
-    public function new()
-    {
-        super();
-    }
+	public function new()
+	{
+		super();
+	}
 
-    public function getCategories():Array<Dynamic>
+	public function getCategories():Array<Dynamic>
     {
         return [none(), bfs(), gfs(), picos(), nenes(), week1(), week2(), week4(), week5(), week6(), week7(), weekend1(), specialCollab1(), week8(), dead()];
     }
@@ -172,4 +172,4 @@ class ChrList extends Lists
     }
 }
 ```
-> `characterList.hxc` on `data/lists` folder.
+> `CharacterList.hxc` on `data/lists` folder.
