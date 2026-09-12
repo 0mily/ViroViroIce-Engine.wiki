@@ -30,6 +30,8 @@
 ## Callbacks
 
 - The modcharts are called on normal scripts files by it's own callbacks. Both are different for `Lua` and `Hscripts`, so be aware on the details.
+> [!IMPORTANT]
+> > This callback thing will be canned soon
 
 | Lua | Hscript | What it does (?) |
 | --- | --- | ---|
@@ -65,3 +67,63 @@
 | `Strum_Gen` / `"gen"` / `"all"` / `"both"` | Both Strums. |
 | `0` 'til `7` | Specific Lane. |
 | `{0, 1, 2, 3}` | Specific LaneS. |
+
+
+# Modifiers
+
+## layout
+
+### scrollMode
+    will be canned later. But this is a remnant from MilyMC v1 that i used that to force a scroll type.
+
+### opposite
+    invert scroll type!!
+
+### flip
+    flip note lanes!! 0 <-> 3 and 1 <=> 2!
+
+### invert
+    same thing as flip, but inverted.
+
+### oppSwap
+    change opponent and player sides.
+
+### cross
+    invert scroll type from only **Down** and **Up**.
+
+### alternate
+    invert scroll type from **Down** and **Right**.
+
+### middle
+    soon will be canned. But enable Middlescroll. (canned bc you can just make "oppSwap: 0.5")
+
+### middle2
+    canned soon too. but it just makes the notes goes to the extremeties of the screen
+
+***
+
+## Note Speed
+
+### noteDash
+    canned. Remnant from MilyMC v2. (boost)
+
+### noteSlow
+    canned. Remnant from MilyMC v2. (brake)
+
+### boost
+    makes a speed curve until the strum receptor.
+
+### wave
+    waves the note speed until the strum receptor.
+
+### brake
+    makes a speed curve to slow it until the strum receptor. (?) my english will be better soon when ts become complete
+
+### receptorScroll
+    that one effect from endless D-Sides REDUX
+
+### zigzag
+    zigzag waves on the notes.
+
+
+## Scale and deformation
