@@ -4,7 +4,7 @@
 <p align="center">This page is still wip. Sorry if it take too long to finish, we are working on it.</p>
 
 > [!IMPORTANT]
-> This is made for Mily's dev build / future commits. Most of stuff here still not available for everyone.
+> Some stuff can not work at the current version of the git. (at the time: **v0.1.6.93db426**)
 
 ---
 ---
@@ -12,7 +12,7 @@
 
 # Creating new Characters
 
-- Creating new characters are quite. You first need the **SpriteSheet** or **Atlas** sprite in your `images/` folder.
+- Creating new characters are quite simple. You first need the **SpriteSheet** or **Atlas** sprite in your `images/` folder.
 
 > It's not NEEDED, but i HIGHLY recommend you to put your sprites on `images/chrs` or `images/characters`
  so it won't be confuse.
@@ -22,6 +22,23 @@
 - **Now, inside the engine**, open the **Master Editor Menu** and select **Character Editor** Option.
 
 <p align="center"><img width="884" height="230" alt="image" src="https://github.com/user-attachments/assets/ec65af7e-c8e0-4ffe-9322-e3b72c344012" /></p>
+
+---
+---
+---
+
+# Creating new Characters
+
+- Creating a new song is quite simple, but pretty different from other [Psych Engine forks](https://github.com/ShadowMario/FNF-PsychEngine/forks).
+
+- First thing you need to do, is create a folder called `songs/` inside your mod. Now, create another folder with the name of your song. You will work all your song inside this folder. An example being this path down here:
+
+<p align="center"><img width="222" height="30" alt="image" src="https://github.com/user-attachments/assets/39ce0d34-7e2e-4733-b0b6-9647f3b612a8" /></p>
+
+- **Now, inside the engine**, open the **Master Editor Menu** and select **Character Editor** Option.
+
+<p align="center"><img width="884" height="230" alt="image" src="https://github.com/user-attachments/assets/ec65af7e-c8e0-4ffe-9322-e3b72c344012" /></p>
+
 
 
 
