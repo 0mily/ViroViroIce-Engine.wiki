@@ -27,103 +27,48 @@
 > * 90+ Modifiers to play with
 > * Support for custom modifiers<sup>[[1]](https://github.com/0mily/ViroViroIce-Engine/wiki/MilyMC-ITM-(Modcharts)#modifiers-customizados-)</sup>
 
-## Callbacks
+## How to use Mily MC?
 
-- The modcharts are called on normal scripts files by it's own callbacks. Both are different for `Lua` and `Hscripts`, so be aware on the details.
-> [!IMPORTANT]
-> > This callback thing will be canned soon
+- You need to first setup your script. MilyMC is a backend that runs in both Hscript and LuaScript. So before anything, it's really important to read [scripting](scripting) tab first to learn the basics.
 
-| Lua | Hscript | What it does (?) |
-| --- | --- | ---|
-| **function milyMC.load()** | **function onMCload()** | runs immediately upon the script is created. |
-| **function milyMC.update(e)** | **function onMCupdate(e)** | runs at update function. |
-| **function milyMC.step(s)** | **function onMCstep(s)** | runs on every step, or in a specific step by using the field. |
-| **function milyMC.beat(b)** | **function onMCbeat(b)** | same as `milyMC.step(s)` but for beat. |
-| **function milyMC.section(st)** | **function onMCsection(st)** | same as `milyMC.step(s)` but for section. |
-| **function milyMC.finished(t)** | **function onMCfinished(t)** | runs immediately when some ease (tag) finishes it's tween. |
-> You can use Post and Pre variants too
+### Lua example:
+```lua
+function onLoad()
+    setMC('drunk', 0.5, 'ply'); -- set "drunk" modchart to player.
+    setStrum('y', -50); -- transform all strums Y position in -50. (ogPos = ogPos - 50)
 
+    easeQueueMC({64, 80}, 'drunk', 0.5, 'quadOut', 'opp'); -- queue the modchart to opponent.
+end
+```
+### Hscript example
+```haxe
+function onLoad() {
+    MilyMC.setMC('drunk', 0.5, 'ply'); // set "drunk" modchart to player.
+    MilyMC.setStrum('y', -50); // transform all strums Y position in -50. (ogPos = ogPos - 50)
 
+    MilyMC.easeQueueMC([64, 80], 'drunk', 0.5, 'quadOut', 'opp'); // queue the modchart to opponent.
+}
+```
+> ALL functions on Hscript starts with `MilyMC.` before any function. And of course, uses `[]` instead of `{}`.
 
+## Functions
+- MilyMC has two groups of functions. The **MCs** and The **Strums**.
+> MC stands for `Modchart` and uses all the modifiers.
+> Strum is used for change a base property of the lanes/receptors. (such as `x`, `y`, `z`, `scale`, `angle` and `alpha`.)
 
+| Function | Example | What it does. |
+| --- | --- | --- |
+| **setMC(name, value, target?, tag?)** | `setMC('drunk', 0.6, 'all', 'nice_tag')` | Sets the Modchart value immediately. |
+| **easeMC(name, value, time, ease, target?, tag?)** | `easeMC('mini', 0.5, 8, 'quadInOut', 'ply')` | Interpolates (tweens) the modifier from its current value to the target value over time (in steps). |
+| **removeMC(tag, target?)** | `removeMC('nice_tag', 'opp')` | Cancels the action associated with a tag and restores its default value. |
+| **setQueueMC(step, name, value, target?, tag?)** | `setQueueMC(64, 'flip', 1, 'ply', 'flip64')` | Schedules a `setMC` to happen at a specific absolute step in the song. |
+| **easeQueueMC(stepRange, name, value, ease, target?, tag?)** | `easeQueueMC([64, 80], 'drunk', 1, 'quadInOut')` | Schedules an interpolation (tween) to happen between two absolute steps. |
+| **removeQueueMC(step, tag, target?)** | `removeQueueMC(128, 'flip64')` | Schedules the removal of a tag at an absolute step. |
+| **setStrum(option, value, target?, tag?)** | `setStrum('x', 100, 'ply', 'moveX')` | Directly alters a base property of the lanes/receptors (`x`, `y`, `z`, `alpha`, `angle`, `scale`). |
+| **easeStrum(option, value, time, ease, target?, tag?)** | `easeStrum('alpha', 0, 4, 'sineOut', 'opp')` | Interpolates a strum property over time. |
+| **setQueueStrum(step, option, value, target?, tag?)** | `setQueueStrum(32, 'y', -80, 'ply')` | Schedules a strum alteration for a specific absolute step. |
+| **easeQueueStrum(stepRange, option, value, ease, target?, tag?)** | `easeQueueStrum([96, 112], 'angle', 360, 'cubeInOut')` | Schedules the interpolation of a strum property between two steps. |
+| **kickMC(name, value, endValue, time, ease, target?, tag?)** | `kickMC('beatKick', 1, 0, 4, 'cubeOut', 'ply')` | Sets a value immediately and tweens to an end value over time (useful for impacts and pulses). |
+| **defineMC(name, callbacks)** | `defineMC('myX', { default: 0, note: function... })` | Creates a custom modifier using a function or an object with specific callbacks. |
+| **removeCustomMC(name)** | `removeCustomMC('myX')` | Removes a custom modifier definition and calls its destroy function if present. |
 
-
-
-
-
-
-## Variables
-
-- those here are all the target Strings you will use. Each one means something.
-
->[!IMPORTANT]
-> > Keep in mind that after the UI change, This part will be changed only to `"strum<Float:Number>"` or the Both sides thing that will turn into `"all"`. So no more `MyDick_Strum` that for some reason don't use strings!!! It will be more easy and also better for songs with more than one Strum.
-> > The lanes will work by it's number order. So if opp side is `0-3` and player is `4-7`. If another strum is created between them, Player will not be `4-7` anymore. Being actually changed to `8-11` to be better to read. I hope it don't sounds confusing. It wont, wait for it :3
-
-| Var Name | ⌖ |
-|---|---|
-| `BF_Strum` / `"bf"` / `"player"` | Player's Strum. |
-| `DAD_Strum` / `"dad"` / `"opponent"` | Opponent's Strum. |
-| `Strum_Gen` / `"gen"` / `"all"` / `"both"` | Both Strums. |
-| `0` 'til `7` | Specific Lane. |
-| `{0, 1, 2, 3}` | Specific LaneS. |
-
-
-# Modifiers
-
-## layout
-
-### scrollMode
-    will be canned later. But this is a remnant from MilyMC v1 that i used that to force a scroll type.
-
-### opposite
-    invert scroll type!!
-
-### flip
-    flip note lanes!! 0 <-> 3 and 1 <=> 2!
-
-### invert
-    same thing as flip, but inverted.
-
-### oppSwap
-    change opponent and player sides.
-
-### cross
-    invert scroll type from only **Down** and **Up**.
-
-### alternate
-    invert scroll type from **Down** and **Right**.
-
-### middle
-    soon will be canned. But enable Middlescroll. (canned bc you can just make "oppSwap: 0.5")
-
-### middle2
-    canned soon too. but it just makes the notes goes to the extremeties of the screen
-
-***
-
-## Note Speed
-
-### noteDash
-    canned. Remnant from MilyMC v2. (boost)
-
-### noteSlow
-    canned. Remnant from MilyMC v2. (brake)
-
-### boost
-    makes a speed curve until the strum receptor.
-
-### wave
-    waves the note speed until the strum receptor.
-
-### brake
-    makes a speed curve to slow it until the strum receptor. (?) my english will be better soon when ts become complete
-
-### receptorScroll
-    that one effect from endless D-Sides REDUX
-
-### zigzag
-    zigzag waves on the notes.
-
-
-## Scale and deformation
